@@ -66,6 +66,23 @@ POST, PUT, and DELETE operations require a configured authorization token.
 
 The local configuration files are excluded from Git.
 
+## Screenshots
+
+### API Documentation
+![API Documentation](docs/screenshots/home.PNG)
+
+### Air Temperatures
+![Air Temperatures](docs/screenshots/temperatures.PNG)
+
+### Sea Temperatures
+![Sea Temperatures](docs/screenshots/sea-temperatures.PNG)
+
+### Weather Warning — Historical Example
+![Historical Weather Warning](docs/screenshots/warning.PNG)
+
+The weather warning screenshot shows historical sample data,
+not a current weather warning.
+
 ## Testing
 
 The application was manually tested on December 8, 2026 using XAMPP.
